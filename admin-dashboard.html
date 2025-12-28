@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard | HostelEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <h2 class="logo">HostelEase</h2>
+
+      <ul>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Verify Hostels</a></li>
+        <li><a href="#">Manage Users</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Logout</a></li>
+      </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+      <!-- HEADER -->
+      <header class="header">
+        <h1>Admin Panel 🛡</h1>
+        <p>Monitor and control hostel platform activities</p>
+      </header>
+
+      <!-- QUICK STATS -->
+      <section class="card-container">
+
+        <div class="card">
+          <h4>Total Users</h4>
+          <p>320</p>
+        </div>
+
+        <div class="card">
+          <h4>Pending Hostels</h4>
+          <p>12</p>
+        </div>
+
+        <div class="card">
+          <h4>Active Hostels</h4>
+          <p>78</p>
+        </div>
+
+      </section>
+
+      <!-- VERIFICATION SECTION -->
+      <section class="cards">
+        <h3>Hostel Verification Requests</h3>
+
+        <div class="card-container">
+
+          <div class="card">
+            <h4>Sunrise Hostel</h4>
+            <p>📍 Indore</p>
+            <p>Status: Pending</p>
+            <div style="margin-top:10px;">
+              <button class="btn">Approve</button>
+              <button class="btn" style="background:#ff4d4d;">Reject</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4>Comfort Stay</h4>
+            <p>📍 Bhopal</p>
+            <p>Status: Pending</p>
+            <div style="margin-top:10px;">
+              <button class="btn">Approve</button>
+              <button class="btn" style="background:#ff4d4d;">Reject</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration</title>
+   
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="user-register">
+    <div class="wrapper">
+        <div class="card1">
+            <h2>Create Your Account</h2>
+            <p class="subtitle">Find the best hostels around you</p>
+
+            <form action="#">
+
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Email</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Enter your phone number" required>
+                </div>
+                
+                
+                <div class="gender-row">
+    <label>Gender</label>
+
+    <label class="gender-inline">
+        <input type="radio" name="gender" value="male" required> Male
+    </label>
+
+    <label class="gender-inline">
+        <input type="radio" name="gender" value="female" required> Female
+    </label>
+
+                 <label class="gender-inline">
+                <input type="radio" name="gender" value="other" required> Other
+              </label>
+            </div>
+
+            <div class="input-box">
+                    <label>City</label>
+                    <select required>
+                        <option value="">Select your city</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Chennai">Chennai</option>
+                        <option value="Kolkata">Kolkata</option>
+                        <option value="Ahmedabad">Ahmedabad</option>
+                    </select>
+                </div>
+
+
+
+                <div class="input-box">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter a password" required>
+                </div>
+
+                <div class="input-box">
+                    <label>Confirm Password</label>
+                    <input type="password" placeholder="Confirm password" required>
+                </div>
+
+               <a href="user-dashboard.html" class="btn">Register</a>
+
+
+            </form>
+
+            <p class="bottom-text">
+                Already have an account? 
+                <a href="#">Login</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="abc.js"></script>
+</body>
+</html>
